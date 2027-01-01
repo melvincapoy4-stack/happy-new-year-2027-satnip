@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our 2026, A Thousand Little Memories ♡</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Lora&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="float" aria-hidden="true"></div>
+<div id="dots" hidden></div>
+<main>
+  <button id="sound" type="button" hidden>🔇</button>
+  <audio id="audio" loop preload="auto"></audio>
+<section class="page active">
+  <h1>Our 2026, A Thousand Little Memories ♡</h1>
+  <form id="lock" class="card">
+    <div id="padlock">🔒</div>
+    <p>The year we first met ...</p>
+    <input id="pass" type="password" placeholder="Our password" aria-label="Password" autocomplete="off">
+    <button>Unlock Our Story ♡</button>
+    <p id="oops" role="alert"></p>
+  </form>
+</section>
+<section class="page">
+  <h2>Every Word I Never Want You to Forget</h2>
+  <p>Little words, countless feelings, and everything I want you to know.</p>
+  <div id="letters" class="grid"></div>
+  <nav><button data-go="2">Next ♡</button></nav>
+</section>
+<section class="page">
+  <h2>Our Little Moments, Forever in My Heart</h2>
+  <p>Every picture tells a story, and every memory means something to me.</p>
+  <div id="album" class="grid"></div>
+  <nav><button data-go="1">Previous</button><button data-go="3">Next ♡</button></nav>
+</section>
+<section class="page">
+  <h2>Before This Year Ends...</h2>
+  <article class="card letter">
+    <p>My bebi,</p>
+    <p>happy new year ganda, hindi ko alam kung paano ko sisimulan tong sulat ko sayo pero, salamat dahil dumating ka sa buhay ko, salamat hindi lg dahil nandyan ka, salamat dahil ikaw ang nagpapasaya sakin tuwing ang araw ko ay malungkot, ikaw ang nagpapakalma sakin sa tuwing gulong gulo ang isip ko, but anw ayokong magdrama muna ngayon, gusto lang kitang batiin ng happy new year hehe. bilis ng panahon no? akalain mo yon dalawang bagong taon na ang lumipas ng magkasama tayo, sa dami nating naging memories lahat yon naging paborito ko kasi sa tuwing nakakasama kita hindi lg saya ang nararamdaman ko pati problema ko nakakalimutan ko. sana sa bagong taon nato mas maging matibay kapa sa mga pangarap mo, at sana panatilin mo paring maging matatag sa gitna ng mga hamon sayo sa buhay, lagi mo lang tatandaan na hindi lg ang sarili mo ang meron ka kundi ako rin.♡</p>
+    <p class="sign">I love you, always, my only satnip. ♡</p>
+  </article>
+  <nav><button data-go="2">Previous</button><button id="bloom">One more thing ♡</button></nav>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
